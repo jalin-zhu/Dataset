@@ -1,0 +1,60 @@
+[
+    {
+        "ID": "Operational Amplifier",
+        "Name": "Operational Amplifier",
+        "Type": "Active component/Amplifier/Operational Amplifier",
+        "Description": "An operational amplifier (op-amp) is a high-gain voltage amplifier with differential inputs and a single-ended output. It is widely used in analog electronics for signal conditioning, filtering, and mathematical operations such as addition, subtraction, integration, and differentiation.",
+        "Tags": ["Operational Amplifier", "Op-Amp", "Analog Electronics", "Signal Conditioning", "Filtering"],
+        "Pins": [
+            {
+                "ID": "Inverting Input",
+                "Name": "Inverting Input (-)",
+                "Type": "Input",
+                "Nodes": ["Inverting Input"]
+            },
+            {
+                "ID": "Non-Inverting Input",
+                "Name": "Non-Inverting Input (+)",
+                "Type": "Input",
+                "Nodes": ["Non-Inverting Input"]
+            },
+            {
+                "ID": "Output",
+                "Name": "Output",
+                "Type": "Output",
+                "Nodes": ["Output"]
+            },
+            {
+                "ID": "Power Supply Positive",
+                "Name": "Power Supply Positive (+V)",
+                "Type": "Power",
+                "Nodes": ["Power Supply Positive"]
+            },
+            {
+                "ID": "Power Supply Negative",
+                "Name": "Power Supply Negative (-V)",
+                "Type": "Power",
+                "Nodes": ["Power Supply Negative"]
+            }
+        ],
+        "Characteristics": {
+            "Parameters": {
+                "V_out_max": "Maximum Output Voltage (Volts)",
+                "I_out_max": "Maximum Output Current (Amperes)",
+                "A_v": "Voltage Gain",
+                "CMRR": "Common-Mode Rejection Ratio",
+                "PSRR": "Power Supply Rejection Ratio",
+                "GBW": "Gain-Bandwidth Product (Hz)",
+                "Slew Rate": "Slew Rate (V/μs)"
+            },
+            "Model Equations": {
+                "Formula": {
+                    "V_out": "V_out = A_v * (V_non_inverting - V_inverting)"
+                },
+                "LaTex": {
+                    "V_out": "V_{out} = A_v \\cdot (V_{+} - V_{-})"
+                }
+            }
+        }
+    }
+]

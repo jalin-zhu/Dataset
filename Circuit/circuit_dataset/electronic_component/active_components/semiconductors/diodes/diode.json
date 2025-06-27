@@ -1,0 +1,100 @@
+[
+    {
+        "ID": "Diode",
+        "Name": "Diode",
+        "Type": "Active component/Semiconductor/Diode",
+        "Description": "A diode is a semiconductor device that allows current to flow in one direction only. It is commonly used for rectification, signal modulation, and voltage regulation.",
+        "Tags": ["Diode", "Semiconductor", "Rectification", "Signal Modulation", "Voltage Regulation"],
+        "Pins": [
+            {
+                "ID": "A", "Name": "Anode", "Type": "Power", "Nodes": ["A"]
+            },
+            {
+                "ID": "K", "Name": "Cathode", "Type": "Power", "Nodes": ["K"]
+            }
+        ],
+        "Characteristics": {
+            "Parameters": {
+                "V_F": "Forward Voltage",
+                "I_F": "Forward Current",
+                "V_R": "Reverse Voltage",
+                "I_R": "Reverse Current",
+                "P_D": "Power Dissipation",
+                "R_F": "Forward Resistance",
+                "C_J": "Junction Capacitance"
+            },
+            "Model Equations": {
+                "Forluma": {
+                    "I_F": "I_F = I_S (e^{V_F / (n V_T)} - 1)",
+                    "I_R": "I_R = I_S (e^{V_R / (n V_T)} - 1)"
+                },
+                "LaTex": {
+                    "I_F": "I_F = I_S \\left( e^{\\frac{V_F}{n V_T}} - 1 \\right)",
+                    "I_R": "I_R = I_S \\left( e^{\\frac{V_R}{n V_T}} - 1 \\right)"
+                }
+            }
+        }
+    },
+    {
+        "ID": "Zener_Diode",
+        "Name": "Zener Diode",
+        "Type": "Active component/Semiconductor/Diode",
+        "Description": "A Zener diode is a type of diode that allows current to flow in the reverse direction when a specific reverse voltage (Zener voltage) is reached. It is commonly used for voltage regulation.",
+        "Tags": ["Zener Diode", "Voltage Regulation", "Semiconductor"],
+        "Pins": [
+            {
+                "ID": "A", "Name": "Anode", "Type": "Power", "Nodes": ["A"]
+            },
+            {
+                "ID": "K", "Name": "Cathode", "Type": "Power", "Nodes": ["K"]
+            }
+        ],
+        "Characteristics": {
+            "Parameters": {
+                "V_Z": "Zener Voltage",
+                "I_Z": "Zener Current",
+                "P_Z": "Power Dissipation",
+                "R_Z": "Zener Resistance"
+            },
+            "Model Equations": {
+                "Forluma": {
+                    "I_Z": "I_Z = I_S (e^{V_Z / (n V_T)} - 1)"
+                },
+                "LaTex": {
+                    "I_Z": "I_Z = I_S \\left( e^{\\frac{V_Z}{n V_T}} - 1 \\right)"
+                }
+            }
+        }
+    },
+    {
+        "ID": "Schottky_Diode",
+        "Name": "Schottky Diode",
+        "Type": "Active component/Semiconductor/Diode",
+        "Description": "A Schottky diode is a semiconductor diode with a low forward voltage drop and fast switching speed. It is commonly used in high-frequency applications and power rectification.",
+        "Tags": ["Schottky Diode", "Fast Switching", "Low Forward Voltage"],
+        "Pins": [
+            {
+                "ID": "A", "Name": "Anode", "Type": "Power", "Nodes": ["A"]
+            },
+            {
+                "ID": "K", "Name": "Cathode", "Type": "Power", "Nodes": ["K"]
+            }
+        ],
+        "Characteristics": {
+            "Parameters": {
+                "V_F": "Forward Voltage",
+                "I_F": "Forward Current",
+                "P_D": "Power Dissipation",
+                "R_F": "Forward Resistance"
+            },
+            "Model Equations": {
+                "Forluma": {
+                    "I_F": "I_F = I_S (e^{V_F / (n V_T)} - 1)"
+                },
+                "LaTex": {
+                    "I_F": "I_F = I_S \\left( e^{\\frac{V_F}{n V_T}} - 1 \\right)"
+                }
+            }
+        }
+    }
+]

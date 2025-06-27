@@ -1,0 +1,46 @@
+[
+    {
+        "ID": "Rheostat ",
+        "Name": "Rheostat",
+        "Type": "Passive component/Resistor/Variable resistor",
+        "Description": "A rheostat is a type of variable resistor used to control current flow in a circuit. It typically has two terminals and a sliding contact that adjusts the resistance. Rheostats are commonly used in applications such as dimmer switches, motor speed controls, and heating elements.",
+        "Tags": ["Rheostat", "Variable Resistor", "Current Control", "Adjustable"],
+        "Pins": [
+            {
+                "ID": "Pin1",
+                "Name": "Terminal 1",
+                "Type": "Power",
+                "Nodes": ["Pin1"]
+            },
+            {
+                "ID": "Pin2",
+                "Name": "Terminal 2",
+                "Type": "Power",
+                "Nodes": ["Pin2"]
+            },
+            {
+                "ID": "Wiper",
+                "Name": "Wiper",
+                "Type": "Power",
+                "Nodes": ["Wiper"]
+            }
+        ],
+        "Characteristics": {
+            "Parameters": {
+                "R_total": "Total Resistance (Ohms)",
+                "R_wiper": "Wiper Resistance (Ohms)",
+                "P_rating": "Power Rating (Watts)",
+                "T_max": "Maximum Operating Temperature (°C)",
+                "T_coefficient": "Temperature Coefficient (ppm/°C)"
+            },
+            "Model Equations": {
+                "Formula": {
+                    "V_out": "V_out = V_in * (R_wiper / (R_total + R_wiper))"
+                },
+                "LaTex": {
+                    "V_out": "V_{out} = V_{in} * \\left( \\frac{R_{wiper}}{R_{total} + R_{wiper}} \\right)"
+                }
+            }
+        }
+    }
+]

@@ -1,0 +1,38 @@
+[
+    {
+        "ID": "Electrolytic capacitor",
+        "Name": "Electrolytic capacitor",
+        "Type": "Passive component/Capacitor/Fixed capacitor",
+        "Description": "An electrolytic capacitor is a type of capacitor that uses an electrolytic dielectric material to store electrical energy. They are known for their high capacitance, low ESR, and high ripple current, making them ideal for power supply filtering and smoothing applications.",
+        "Tags": ["Electrolytic capacitor", "Fixed capacitor", "High capacitance", "Low ESR"],
+        "Pins": [
+            {
+                "ID": "Pin1",
+                "Name": "Terminal 1",
+                "Type": "Power",
+                "Nodes": ["Pin1"]
+            },
+            {
+                "ID": "Pin2",
+                "Name": "Terminal 2",
+                "Type": "Power",
+                "Nodes": ["Pin2"]
+            }
+        ],
+        "Characteristics": {
+            "Parameters": {
+                "C_value": "Capacitance Value (Farads)",
+                "T_max": "Maximum Operating Temperature (°C)",
+                "T_coefficient": "Temperature Coefficient (ppm/°C)"
+            },
+            "Model Equations": {
+                "Formula": {
+                    "C_value": "C_value = C_value * T_coefficient"
+                },
+                "LaTex": {
+                    "C_value": "C_{value} = C_{value} \\cdot T_{coefficient}"
+                }
+            }
+        }
+    }
+]

@@ -1,0 +1,39 @@
+[
+    {
+        "ID": "Tuning capacitor",
+        "Name": "Tuning capacitor",
+        "Type": "Passive component/Capacitor/Variable capacitor",
+        "Description": "A tuning capacitor is a type of capacitor that is used to tune the resonant frequency of an LC circuit. They are known for their high stability, low loss, and small size, making them ideal for high-frequency applications.",
+        "Tags": ["Tuning capacitor", "Variable capacitor", "High frequency", "Small size"],
+        "Pins": [
+            {
+                "ID": "Pin1",
+                "Name": "Terminal 1",
+                "Type": "Power",
+                "Nodes": ["Pin1"]
+            },
+            
+            {
+                "ID": "Pin2",
+                "Name": "Terminal 2",
+                "Type": "Power",
+                "Nodes": ["Pin2"]
+            }
+        ],
+        "Characteristics": {
+            "Parameters": {
+                "C_value": "Capacitance Value (Farads)",
+                "T_max": "Maximum Operating Temperature (°C)",
+                "T_coefficient": "Temperature Coefficient (ppm/°C)"
+            },
+            "Model Equations": {
+                "Formula": {
+                    "C_value": "C_value = C_value * T_coefficient"
+                },
+                "LaTex": {
+                    "C_value": "C_{value} = C_{value} \\cdot T_{coefficient}"
+                }
+            }
+        }
+    }
+]

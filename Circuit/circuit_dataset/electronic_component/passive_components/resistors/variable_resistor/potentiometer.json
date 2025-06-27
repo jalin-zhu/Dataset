@@ -1,0 +1,46 @@
+[
+    {
+        "ID": "Potentiometer",
+        "Name": "Potentiometer",
+        "Type": "Passive component/Resistor/Variable resistor",
+        "Description": "A potentiometer is a three-terminal resistor with a sliding or rotating contact that forms an adjustable voltage divider. It is commonly used to adjust levels in audio equipment, control brightness in lighting, and set calibration values in various electronic devices.",
+        "Tags": ["Potentiometer", "Variable Resistor", "Adjustable", "Voltage Divider"],
+        "Pins": [
+            {
+                "ID": "Pin1",
+                "Name": "Terminal 1",
+                "Type": "Power",
+                "Nodes": ["Pin1"]
+            },
+            {
+                "ID": "Pin2",
+                "Name": "Terminal 2",
+                "Type": "Power",
+                "Nodes": ["Pin2"]
+            },
+            {
+                "ID": "Pin3",
+                "Name": "Wiper",
+                "Type": "Power",
+                "Nodes": ["Wiper"]
+            }
+        ],
+        "Characteristics": {
+            "Parameters": {
+                "R_total": "Total Resistance (Ohms)",
+                "R_wiper": "Wiper Resistance (Ohms)",
+                "P_rating": "Power Rating (Watts)",
+                "T_max": "Maximum Operating Temperature (°C)",
+                "T_coefficient": "Temperature Coefficient (ppm/°C)"
+            },
+            "Model Equations": {
+                "Formula": {
+                    "V_out": "V_out = V_in * (R_wiper / (R_total + R_wiper))"
+                },
+                "LaTex": {
+                    "V_out": "V_{out} = V_{in} * \\left( \\frac{R_{wiper}}{R_{total} + R_{wiper}} \\right)"
+                }
+            }
+        }
+    }
+]

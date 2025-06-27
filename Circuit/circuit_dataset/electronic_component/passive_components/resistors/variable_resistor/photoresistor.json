@@ -1,0 +1,45 @@
+[
+    {
+        "ID": "Photoresistor",
+        "Name": "Photoresistor",
+        "Type": "Passive component/Resistor/Variable resistor",
+        "Description": "A photoresistor is a light-dependent resistor (LDR) that changes its resistance based on the intensity of light falling on it. It is commonly used in light sensing applications, such as automatic street lights and camera exposure control.",
+        "Tags": ["Photoresistor", "LDR", "Light Sensor", "Variable Resistor"],
+        "Pins": [
+            {
+                "ID": "Pin1",
+                "Name": "Terminal 1",
+                "Type": "Power",
+                "Nodes": ["Pin1"]
+            },
+            {
+                "ID": "Pin2",
+                "Name": "Terminal 2",
+                "Type": "Power",
+                "Nodes": ["Pin2"]
+            },
+            {
+                "ID": "Pin3",
+                "Name": "Wiper",
+                "Type": "Power",
+                "Nodes": ["Wiper"]
+            }
+        ],
+        "Characteristics": {
+            "Parameters": {
+                "R_value": "Resistance Value (Ohms)",
+                "P_rating": "Power Rating (Watts)",
+                "T_max": "Maximum Operating Temperature (°C)",
+                "T_coefficient": "Temperature Coefficient (ppm/°C)"
+            },
+            "Model Equations": {
+                "Formula": {
+                    "P_dissipated": "P_dissipated = I^2 * R_value"
+                },
+                "LaTex": {
+                    "P_dissipated": "P_{dissipated} = I^2 \\cdot R_{value}"
+                }
+            }
+        }
+    }
+]

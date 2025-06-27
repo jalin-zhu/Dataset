@@ -1,0 +1,69 @@
+[
+    {
+        "ID": "7 segment display",
+        "Name": "7 segment display",
+        "Type": "Active component/Display/LED/7 segment display",
+        "Description": "A 7 segment display is a type of LED display that is used to display numbers and letters. It is made of 7 LEDs that are arranged in a specific pattern to form the digits 0-9 and letters A-F.",
+        "Tags": ["7 segment display", "LED display", "Display", "LED"],
+        "Pins": [
+            {
+                "ID": "Pin1",
+                "Name": "Terminal 1",
+                "Type": "Power",
+                "Nodes": ["Pin1"]
+            },
+            {
+                "ID": "Pin2",
+                "Name": "Terminal 2",
+                "Type": "Power",
+                "Nodes": ["Pin2"]
+            },
+            {
+                "ID": "Pin3",
+                "Name": "Terminal 3",
+                "Type": "Power",
+                "Nodes": ["Pin3"]
+            },
+            {
+                "ID": "Pin4",
+                "Name": "Terminal 4",
+                "Type": "Power",
+                "Nodes": ["Pin4"]
+            },
+            {
+                "ID": "Pin5",
+                "Name": "Terminal 5",
+                "Type": "Power",
+                "Nodes": ["Pin5"]
+            },
+            {
+                "ID": "Pin6",
+                "Name": "Terminal 6",
+                "Type": "Power",
+                "Nodes": ["Pin6"]
+            },
+            {
+                "ID": "Pin7",
+                "Name": "Terminal 7",
+                "Type": "Power",
+                "Nodes": ["Pin7"]
+            }
+        ],
+        "Characteristics": {
+            "Parameters": {
+                "V_forward": "Forward Voltage (Volts)",
+                "I_forward": "Forward Current (Amperes)",
+                "V_reverse": "Reverse Voltage (Volts)",
+                "I_reverse": "Reverse Current (Amperes)"
+            },
+            "Model Equations": {
+                "Formula": {
+                    "V_forward": "V_forward = V_forward * I_forward"
+                },
+                "LaTex": {
+                    "V_forward": "V_{forward} = V_{forward} \\cdot I_{forward}"
+                }
+            }
+        }
+    }
+]

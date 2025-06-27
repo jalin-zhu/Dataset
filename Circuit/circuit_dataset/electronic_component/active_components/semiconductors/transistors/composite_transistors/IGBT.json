@@ -1,0 +1,44 @@
+[
+    {
+        "ID": "IGBT",
+        "Name": "Insulated Gate Bipolar Transistor (IGBT)",
+        "Type": "Active component/Semiconductor/Transistor/Composite transistor",
+        "Description": "IGBT is a type of transistor that combines the characteristics of both BJTs and MOSFETs. It is widely used in power electronics for applications such as motor drives, induction heating, and power inverters.",
+        "Tags": ["IGBT", "Insulated Gate Bipolar Transistor", "Power Electronics"],
+        "Pins": [
+            {
+                "ID": "D", "Name": "Drain", "Type": "Power", "Nodes": ["D"]
+            },
+            {
+                "ID": "G", "Name": "Gate", "Type": "Control", "Nodes": ["G"]
+            },
+            {
+                "ID": "S", "Name": "Source", "Type": "Power", "Nodes": ["S"]
+            }
+        ],
+        "Characteristics": {
+            "Parameters": {
+                "V_GS": "Gate-Source Voltage",
+                "V_DS": "Drain-Source Voltage",
+                "V_th": "Threshold Voltage",
+                "I_D": "Drain Current",
+                "P_D": "Drain Power",
+                "R_DS": "Drain-Source Resistance",
+                "C_GS": "Gate-Source Capacitance",
+                "C_GD": "Gate-Drain Capacitance",
+                "C_DS": "Drain-Source Capacitance",
+                "F_T": "Cutoff Frequency",
+                "F_MAX": "Maximum Frequency",
+                "F_MIN": "Minimum Frequency"
+            },
+            "Model Equations": {
+                "Forluma":{
+                    "I_D": "I_D = I_DSS * (1 - V_GS / V_TH) * (1 + V_DS / V_P)"
+                },
+                "LaTex": {
+                    "I_D": "I_{\\text{leak}} = I_0 \\left( e^{\\frac{V}{\\eta V_T}} - 1 \\right)"
+                }
+            }
+        }
+    }
+]

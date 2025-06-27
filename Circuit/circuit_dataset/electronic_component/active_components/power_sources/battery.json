@@ -1,0 +1,42 @@
+[
+    {
+        "Name": "Battery",
+        "Description": "A battery is a device that stores chemical energy and converts it to electrical energy. It consists of one or more electrochemical cells that convert stored chemical energy into electrical energy through electrochemical reactions.",
+        "Image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/AA_Alkaline_Battery.jpg/800px-AA_Alkaline_Battery.jpg",
+        "Type": "Active Component",
+        "Subtype": "Power Source",
+        "Category": "Electronic Component",
+        "Tags": ["Battery", "Power Source", "Energy Storage", "Chemical Energy", "Electrical Energy"],
+        "Pins": [
+            {
+                "Id": "Positive",
+                "Name": "Positive Terminal",
+                "Type": "Power",
+                "Nodes": ["Positive"]
+            },
+            {
+                "Id": "Negative",
+                "Name": "Negative Terminal",
+                "Type": "Power",
+                "Nodes": ["Negative"]
+            }
+        ],
+        "Characteristics": {
+            "Parameters": {
+                "V_nominal": "Nominal Voltage",
+                "C_capacity": "Capacity (Ah)",
+                "I_max": "Maximum Current",
+                "P_max": "Maximum Power",
+                "R_internal": "Internal Resistance"
+            },
+            "Model_equations": {
+                "Formula": {
+                    "V_out": "V_out = V_nominal - I * R_internal"
+                },
+                "Latex": {
+                    "V_out": "V_{out} = V_{nominal} - I \\cdot R_{internal}"
+                }
+            }
+        }
+    }
+]

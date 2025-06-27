@@ -1,0 +1,38 @@
+[
+    {
+        "ID": "Ceramic capacitor",
+        "Name": "Ceramic capacitor",
+        "Type": "Passive component/Capacitor/Fixed capacitor",
+        "Description": "A ceramic capacitor is a type of capacitor that uses a ceramic dielectric material to store electrical energy. They are known for their high stability, low loss, and small size, making them ideal for high-frequency applications.",
+        "Tags": ["Ceramic capacitor", "Fixed capacitor", "High frequency", "Small size"],
+        "Pins": [
+            {
+                "ID": "Pin+",
+                "Name": "Terminal +",
+                "Type": "Power",
+                "Nodes": ["Pin1"]
+            },
+            {
+                "ID": "Pin-",
+                "Name": "Terminal -",
+                "Type": "Power",
+                "Nodes": ["Pin2"]
+            }
+        ],
+        "Characteristics": {
+            "Parameters": {
+                "C_value": "Capacitance Value (Farads)",
+                "T_max": "Maximum Operating Temperature (°C)",
+                "T_coefficient": "Temperature Coefficient (ppm/°C)"
+            },
+            "Model Equations": {
+                "Formula": {
+                    "C_value": "C_value = C_value * T_coefficient"
+                },
+                "LaTex": {
+                    "C_value": "C_{value} = C_{value} \\cdot T_{coefficient}"
+                }
+            }
+        }
+    }
+]

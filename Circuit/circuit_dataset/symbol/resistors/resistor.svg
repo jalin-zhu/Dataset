@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="100" height="200" xmlns="http://www.w3.org/2000/svg">
+    <!--resistor(IEC standards)-->
+    <line x1="5" y1="50" x2="30" y2="50" stroke="black" stroke-width="2"/>
+    <line x1="70" y1="50" x2="95" y2="50" stroke="black" stroke-width="2"/>
+    <rect x="30" y="45" width="40" height="10" fill="none" stroke="black" stroke-width="2"/>
+
+    <!--American Heritage Materials-->
+    <line x1="5" y1="150" x2="30" y2="150" stroke="black" stroke-width="2"/>
+    <line x1="70" y1="150" x2="95" y2="150" stroke="black" stroke-width="2"/>
+    <path d="M29 150 
+       L35 140 L41 160 
+       L47 140 L53 160 
+       L59 140 L65 160
+       L71 150" 
+    fill="none" 
+    stroke="black" 
+    stroke-width="2"/>
+</svg>

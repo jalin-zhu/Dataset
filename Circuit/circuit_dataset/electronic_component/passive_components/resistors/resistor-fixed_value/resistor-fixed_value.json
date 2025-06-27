@@ -1,0 +1,39 @@
+[
+    {
+        "ID": "Resistor",
+        "Name": "Power resistor",
+        "Type": "Passive component/Resistor/Fixed value",
+        "Description": "A power resistor is a type of resistor designed to dissipate significant amounts of power, typically used in high-power applications such as power supplies, motor drives, and industrial equipment. They are built to handle high currents and voltages while maintaining stability and reliability.",
+        "Tags": ["Power Resistor", "High Power", "Fixed Value", "Industrial"],
+        "Pins": [
+            {
+                "ID": "Pin1",
+                "Name": "Terminal 1",
+                "Type": "Power",
+                "Nodes": ["Pin1"]
+            },
+            {
+                "ID": "Pin2",
+                "Name": "Terminal 2",
+                "Type": "Power",
+                "Nodes": ["Pin2"]
+            }
+        ],
+        "Characteristics": {
+            "Parameters": {
+                "R_value": "Resistance Value (Ohms)",
+                "P_rating": "Power Rating (Watts)",
+                "T_max": "Maximum Operating Temperature (°C)",
+                "T_coefficient": "Temperature Coefficient (ppm/°C)"
+            },
+            "Model Equations": {
+                "Formula": {
+                    "P_dissipated": "P_dissipated = I^2 * R_value"
+                },
+                "LaTex": {
+                    "P_dissipated": "P_{dissipated} = I^2 \\cdot R_{value}"
+                }
+            }
+        }
+    }
+]

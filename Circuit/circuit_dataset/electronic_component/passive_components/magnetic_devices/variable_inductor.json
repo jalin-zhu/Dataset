@@ -1,0 +1,38 @@
+[
+    {
+        "ID": "Variable inductor",
+        "Name": "Variable inductor",
+        "Type": "Passive component/Magnetic device",
+        "Description": "A variable inductor is a type of inductor that is used to change the inductance of a circuit. It is made of a coil of wire and is used to store energy in a magnetic field. It is used in various applications such as power supplies, motor drives, and industrial equipment.",
+        "Tags": ["Variable inductor", "Magnetic device", "Power supply", "Motor drive", "Industrial equipment"],
+        "Pins": [
+            {
+                "ID": "Pin1",
+                "Name": "Terminal 1",
+                "Type": "Power",
+                "Nodes": ["Pin1"]
+            },
+            {
+                "ID": "Pin2",
+                "Name": "Terminal 2",
+                "Type": "Power",
+                "Nodes": ["Pin2"]
+            }
+        ],
+        "Characteristics": {
+            "Parameters": {
+                "L_value": "Inductance Value (Henries)",
+                "T_max": "Maximum Operating Temperature (°C)",
+                "T_coefficient": "Temperature Coefficient (ppm/°C)"
+            },
+            "Model Equations": {
+                "Formula": {
+                    "L_value": "L_value = L_value * T_coefficient"
+                },
+                "LaTex": {
+                    "L_value": "L_{value} = L_{value} \\cdot T_{coefficient}"
+                }
+            }
+        }
+    }
+]

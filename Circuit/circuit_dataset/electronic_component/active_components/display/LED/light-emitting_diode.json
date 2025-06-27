@@ -1,0 +1,39 @@
+[
+    {
+        "ID": "Light-emitting diode",
+        "Name": "Light-emitting diode",
+        "Type": "Active component/Display/LED/Light-emitting diode",
+        "Description": "A light-emitting diode is a type of LED that is used to emit light. It is made of a semiconductor material and is used in various applications such as lighting, displays, and signaling.",
+        "Tags": ["Light-emitting diode", "LED", "Display", "Light"],
+        "Pins": [
+            {
+                "ID": "Pin1",
+                "Name": "Terminal 1",
+                "Type": "Power",
+                "Nodes": ["Pin1"]
+            },
+            {
+                "ID": "Pin2",
+                "Name": "Terminal 2",
+                "Type": "Power",
+                "Nodes": ["Pin2"]
+            }
+        ],
+        "Characteristics": {
+            "Parameters": {
+                "V_forward": "Forward Voltage (Volts)",
+                "I_forward": "Forward Current (Amperes)",
+                "V_reverse": "Reverse Voltage (Volts)",
+                "I_reverse": "Reverse Current (Amperes)"
+            },
+            "Model Equations": {
+                "Formula": {
+                    "V_forward": "V_forward = V_forward * I_forward"
+                },
+                "LaTex": {
+                    "V_forward": "V_{forward} = V_{forward} \\cdot I_{forward}"
+                }
+            }
+        }
+    }
+]

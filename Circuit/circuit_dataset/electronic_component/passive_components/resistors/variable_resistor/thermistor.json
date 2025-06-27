@@ -1,0 +1,40 @@
+[
+    {
+        "ID": "Thermistor",
+        "Name": "Thermistor",
+        "Type": "Passive component/Resistor/Variable resistor",
+        "Description": "A thermistor is a type of resistor whose resistance varies significantly with temperature. They are commonly used in temperature sensing and control applications.",
+        "Tags": ["Thermistor", "Temperature Sensor", "Variable Resistor"],
+        "Pins": [
+            {
+                "ID": "Pin1",
+                "Name": "Terminal 1",
+                "Type": "Power",
+                "Nodes": ["Pin1"]
+            },
+            {
+                "ID": "Pin2",
+                "Name": "Terminal 2",
+                "Type": "Power",
+                "Nodes": ["Pin2"]
+            }
+        ],
+        "Characteristics": {
+            "Parameters": {
+                "R_value": "Resistance Value (Ohms)",
+                "B_coefficient": "Beta Coefficient (K)",
+                "P_rating": "Power Rating (Watts)",
+                "T_max": "Maximum Operating Temperature (°C)",
+                "T_coefficient": "Temperature Coefficient (ppm/°C)"
+            },
+            "Model Equations": {
+                "Formula": {
+                    "R_T": "R_T = R_0 * e^{B \\left( \\frac{1}{T} - \\frac{1}{T_0} \\right)}"
+                },
+                "LaTex": {
+                    "R_T": "R_T = R_0 \\cdot e^{B \\left( \\frac{1}{T} - \\frac{1}{T_0} \\right)}"
+                }
+            }
+        }
+    }
+]

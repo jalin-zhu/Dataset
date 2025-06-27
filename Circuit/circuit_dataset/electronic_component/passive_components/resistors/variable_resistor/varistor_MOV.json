@@ -1,0 +1,40 @@
+[
+    {
+        "ID": "MOV",
+        "Name": "Varistor (MOV)",
+        "Type": "Passive component/Resistor/Variable resistor",
+        "Description": "A varistor (Voltage Dependent Resistor) is a type of resistor whose resistance varies with the applied voltage. It is commonly used for over-voltage protection in electronic circuits.",
+        "Tags": ["Varistor", "MOV", "Voltage Protection"],
+        "Pins": [
+            {
+                "ID": "Pin1",
+                "Name": "Terminal 1",
+                "Type": "Power",
+                "Nodes": ["Pin1"]
+            },
+            {
+                "ID": "Pin2",
+                "Name": "Terminal 2",
+                "Type": "Power",
+                "Nodes": ["Pin2"]
+            }
+        ],
+        "Characteristics": {
+            "Parameters": {
+                "R_min": "Minimum Resistance (Ohms)",
+                "R_max": "Maximum Resistance (Ohms)",
+                "V_br": "Breakdown Voltage (Volts)",
+                "P_rating": "Power Rating (Watts)",
+                "T_max": "Maximum Operating Temperature (°C)"
+            },
+            "Model Equations": {
+                "Formula": {
+                    "I": "I = \\frac{V}{R}"
+                },
+                "LaTex": {
+                    "I": "I = \\frac{V}{R}"
+                }
+            }
+        }
+    }
+]

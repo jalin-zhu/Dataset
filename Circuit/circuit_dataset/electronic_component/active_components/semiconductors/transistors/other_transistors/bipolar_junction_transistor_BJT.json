@@ -1,0 +1,78 @@
+[
+    {
+        "ID": "NPN_BJT",
+        "Name": "NPN Bipolar Junction Transistor (BJT)",
+        "Type": "Active component/Semiconductor/Transistor/Other transistor",
+        "Description": "NPN BJT is a type of bipolar junction transistor that uses n-type material for the emitter and collector, and p-type material for the base. It is widely used in amplification and switching applications.",
+        "Tags": ["NPN BJT", "Bipolar Junction Transistor", "Power Electronics"],
+        "Pins": [
+            {
+                "ID": "C", "Name": "Collector", "Type": "Power", "Nodes": ["C"]
+            },
+            {
+                "ID": "B", "Name": "Base", "Type": "Control", "Nodes": ["B"]
+            },
+            {
+                "ID": "E", "Name": "Emitter", "Type": "Power", "Nodes": ["E"]
+            }
+        ],
+        "Characteristics": {
+            "Parameters": {
+                "V_BE": "Base-Emitter Voltage",
+                "V_CE": "Collector-Emitter Voltage",
+                "I_C": "Collector Current",
+                "I_B": "Base Current",
+                "P_D": "Drain Power",
+                "R_C": "Collector Resistance",
+                "C_BE": "Base-Emitter Capacitance",
+                "C_BC": "Base-Collector Capacitance"
+            },
+            "Model Equations": {
+                "Forluma":{
+                    "I_C": "I_C = I_S (e^{V_BE/V_T} - 1)"
+                },
+                "LaTex": {
+                    "I_C": "I_C = I_S (e^{V_BE/V_T} - 1)"
+                }
+            }
+        }
+    },
+    {
+        "ID": "PNP_BJT",
+        "Name": "PNP Bipolar Junction Transistor (BJT)",
+        "Type": "Active component/Semiconductor/Transistor/Other transistor",
+        "Description": "PNP BJT is a type of bipolar junction transistor that uses p-type material for the emitter and collector, and n-type material for the base. It is commonly used in amplification and switching applications.",
+        "Tags": ["PNP BJT", "Bipolar Junction Transistor", "Power Electronics"],
+        "Pins": [
+            {
+                "ID": "C", "Name": "Collector", "Type": "Power", "Nodes": ["C"]
+            },
+            {
+                "ID": "B", "Name": "Base", "Type": "Control", "Nodes": ["B"]
+            },
+            {
+                "ID": "E", "Name": "Emitter", "Type": "Power", "Nodes": ["E"]
+            }
+        ],
+        "Characteristics": {
+            "Parameters": {
+                "V_BE": "Base-Emitter Voltage",
+                "V_CE": "Collector-Emitter Voltage",
+                "I_C": "Collector Current",
+                "I_B": "Base Current",
+                "P_D": "Drain Power",
+                "R_C": "Collector Resistance",
+                "C_BE": "Base-Emitter Capacitance",
+                "C_BC": "Base-Collector Capacitance"
+            },
+            "Model Equations": {
+                "Forluma":{
+                    "I_C": "I_C = I_S (e^{V_BE/V_T} - 1)"
+                },
+                "LaTex": {
+                    "I_C": "I_C = I_S (e^{V_BE/V_T} - 1)"
+                }
+            }
+        }
+    }
+]

@@ -1,0 +1,80 @@
+[
+    {
+        "ID": "Buck",
+        "Name": "Buck Converter",
+        "Type": "DC-DC Converter/Buck Converter",
+        "Description": "A buck converter is a type of DC-DC converter that steps down voltage from a higher level to a lower level.",
+        "Tags": ["Buck Converter", "DC-DC Converter", "Voltage Regulation", "Power Electronics"],
+        "Pins": [
+            {
+                "ID": "Input Voltage",
+                "Name": "Input Voltage (Vin)",
+                "Type": "Input",
+                "Nodes": ["Input Voltage"]
+            },
+            {
+                "ID": "Output Voltage",
+                "Name": "Output Voltage (Vout)",
+                "Type": "Output",
+                "Nodes": ["Output Voltage"]
+            },
+            {
+                "ID": "Switch Control",
+                "Name": "Switch Control (SW)",
+                "Type": "Control",
+                "Nodes": ["Switch Control"]
+            },
+            {
+                "ID": "Inductor",
+                "Name": "Inductor (L)",
+                "Type": "Passive",
+                "Nodes": ["Inductor"]
+            },
+            {
+                "ID": "Capacitor",
+                "Name": "Capacitor (C)",
+                "Type": "Passive",
+                "Nodes": ["Capacitor"]
+            }
+        ],
+        "Topology": {
+            "NODES": {
+                "Nodes": ["n1", "n2", "n3", "n4", "n5"],
+                "Capacitor": [{"C1": {"Pins": ["Pin+", "Pin-"]}}],
+                "Inductor": [{"L1": {"Pins": ["Pin1", "Pin2"]}}],
+                "Diodes": [{"D1": {"Pins": ["Pin1", "Pin2"]}}],
+                "Switches": [{"S1": {"MOS": {"Q1": {"Pins": ["D", "G", "S"]}}}}, {"S1": {"BJT": {"Q1": {"Pins": ["C", "B", "E"]}}}}],
+                "Ground": ["GND"],
+                "Power_Input": ["Vin"],
+                "Power_Output": ["Vout"],
+                "Signal": ["SW"]
+            },
+            "Connect": {
+                "n1": ["Vin"],
+                "n2": ["SW",{"S1": {"MOS": {"Q1": {"Pins": ["G"]}}}}, {"S1": {"BJT": {"Q1": {"Pins": ["B"]}}}}],
+                "n3": ["C1",{"S1": {"MOS": {"Q1": {"Pins": ["G"]}}}}, {"S1": {"BJT": {"Q1": {"Pins": ["B"]}}}}, "L1"],
+                "n4": ["L1"],
+                "n5": ["Vout"],
+                "C1": ["n"]
+            }
+        },
+        "Characteristics": {
+            "Parameters": {
+                "V_in": "Input Voltage (Volts)",
+                "V_out": "Output Voltage (Volts)",
+                "I_out": "Output Current (Amperes)",
+                "Duty Cycle": "Duty Cycle (0 to 1)",
+                "Efficiency": "Efficiency (%)",
+                "Switching Frequency": "Switching Frequency (Hz)"
+            },
+            "Model Equations": {
+                "Formula": {
+                    "V_out": "V_out = V_in * Duty Cycle"
+                },
+                "LaTex": {
+                    "V_out": "V_{out} = V_{in} \\cdot D"
+                }
+            }
+        }
+    }
+]
