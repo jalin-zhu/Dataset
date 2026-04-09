@@ -17,12 +17,6 @@
                 "Name": "Terminal 2",
                 "Type": "Power",
                 "Nodes": ["Pin2"]
-            },
-            {
-                "ID": "Pin3",
-                "Name": "Wiper",
-                "Type": "Power",
-                "Nodes": ["Wiper"]
             }
         ],
         "Characteristics": {

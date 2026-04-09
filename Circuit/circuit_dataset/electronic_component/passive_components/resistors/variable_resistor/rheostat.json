@@ -1,6 +1,6 @@
 [
     {
-        "ID": "Rheostat ",
+        "ID": "Rheostat",
         "Name": "Rheostat",
         "Type": "Passive component/Resistor/Variable resistor",
         "Description": "A rheostat is a type of variable resistor used to control current flow in a circuit. It typically has two terminals and a sliding contact that adjusts the resistance. Rheostats are commonly used in applications such as dimmer switches, motor speed controls, and heating elements.",

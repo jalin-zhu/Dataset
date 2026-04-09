@@ -9,13 +9,13 @@
         "Tags": ["Battery", "Power Source", "Energy Storage", "Chemical Energy", "Electrical Energy"],
         "Pins": [
             {
-                "Id": "Positive",
+                "ID": "Positive",
                 "Name": "Positive Terminal",
                 "Type": "Power",
                 "Nodes": ["Positive"]
             },
             {
-                "Id": "Negative",
+                "ID": "Negative",
                 "Name": "Negative Terminal",
                 "Type": "Power",
                 "Nodes": ["Negative"]
@@ -29,11 +29,11 @@
                 "P_max": "Maximum Power",
                 "R_internal": "Internal Resistance"
             },
-            "Model_equations": {
+            "Model Equations": {
                 "Formula": {
                     "V_out": "V_out = V_nominal - I * R_internal"
                 },
-                "Latex": {
+                "LaTex": {
                     "V_out": "V_{out} = V_{nominal} - I \\cdot R_{internal}"
                 }
             }

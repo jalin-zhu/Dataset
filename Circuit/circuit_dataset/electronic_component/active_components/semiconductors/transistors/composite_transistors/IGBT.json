@@ -7,36 +7,36 @@
         "Tags": ["IGBT", "Insulated Gate Bipolar Transistor", "Power Electronics"],
         "Pins": [
             {
-                "ID": "D", "Name": "Drain", "Type": "Power", "Nodes": ["D"]
+                "ID": "C", "Name": "Collector", "Type": "Power", "Nodes": ["C"]
             },
             {
                 "ID": "G", "Name": "Gate", "Type": "Control", "Nodes": ["G"]
             },
             {
-                "ID": "S", "Name": "Source", "Type": "Power", "Nodes": ["S"]
+                "ID": "E", "Name": "Emitter", "Type": "Power", "Nodes": ["E"]
             }
         ],
         "Characteristics": {
             "Parameters": {
-                "V_GS": "Gate-Source Voltage",
-                "V_DS": "Drain-Source Voltage",
+                "V_GE": "Gate-Emitter Voltage",
+                "V_CE": "Collector-Emitter Voltage",
                 "V_th": "Threshold Voltage",
-                "I_D": "Drain Current",
-                "P_D": "Drain Power",
-                "R_DS": "Drain-Source Resistance",
-                "C_GS": "Gate-Source Capacitance",
-                "C_GD": "Gate-Drain Capacitance",
-                "C_DS": "Drain-Source Capacitance",
+                "I_C": "Collector Current",
+                "P_D": "Power Dissipation",
+                "R_CE": "Collector-Emitter On-State Resistance",
+                "C_GE": "Gate-Emitter Capacitance",
+                "C_GC": "Gate-Collector Capacitance",
+                "C_CE": "Collector-Emitter Capacitance",
                 "F_T": "Cutoff Frequency",
                 "F_MAX": "Maximum Frequency",
                 "F_MIN": "Minimum Frequency"
             },
             "Model Equations": {
-                "Forluma":{
-                    "I_D": "I_D = I_DSS * (1 - V_GS / V_TH) * (1 + V_DS / V_P)"
+                "Formula":{
+                    "I_C": "I_C = I_S * (e^{V_GE / V_T} - 1)"
                 },
                 "LaTex": {
-                    "I_D": "I_{\\text{leak}} = I_0 \\left( e^{\\frac{V}{\\eta V_T}} - 1 \\right)"
+                    "I_C": "I_C = I_S \\cdot \\left( e^{\\frac{V_{GE}}{V_T}} - 1 \\right)"
                 }
             }
         }

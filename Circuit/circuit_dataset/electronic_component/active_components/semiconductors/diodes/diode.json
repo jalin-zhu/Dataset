@@ -24,7 +24,7 @@
                 "C_J": "Junction Capacitance"
             },
             "Model Equations": {
-                "Forluma": {
+                "Formula": {
                     "I_F": "I_F = I_S (e^{V_F / (n V_T)} - 1)",
                     "I_R": "I_R = I_S (e^{V_R / (n V_T)} - 1)"
                 },
@@ -57,7 +57,7 @@
                 "R_Z": "Zener Resistance"
             },
             "Model Equations": {
-                "Forluma": {
+                "Formula": {
                     "I_Z": "I_Z = I_S (e^{V_Z / (n V_T)} - 1)"
                 },
                 "LaTex": {
@@ -88,7 +88,7 @@
                 "R_F": "Forward Resistance"
             },
             "Model Equations": {
-                "Forluma": {
+                "Formula": {
                     "I_F": "I_F = I_S (e^{V_F / (n V_T)} - 1)"
                 },
                 "LaTex": {
