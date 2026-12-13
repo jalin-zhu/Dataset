@@ -22,13 +22,13 @@
                 "V_CE": "Collector-Emitter Voltage",
                 "I_C": "Collector Current",
                 "I_B": "Base Current",
-                "P_D": "Drain Power",
+                "P_D": "Power Dissipation",
                 "R_C": "Collector Resistance",
                 "C_BE": "Base-Emitter Capacitance",
                 "C_BC": "Base-Collector Capacitance"
             },
             "Model Equations": {
-                "Forluma":{
+                "Formula":{
                     "I_C": "I_C = I_S (e^{V_BE/V_T} - 1)"
                 },
                 "LaTex": {
@@ -60,13 +60,13 @@
                 "V_CE": "Collector-Emitter Voltage",
                 "I_C": "Collector Current",
                 "I_B": "Base Current",
-                "P_D": "Drain Power",
+                "P_D": "Power Dissipation",
                 "R_C": "Collector Resistance",
                 "C_BE": "Base-Emitter Capacitance",
                 "C_BC": "Base-Collector Capacitance"
             },
             "Model Equations": {
-                "Forluma":{
+                "Formula":{
                     "I_C": "I_C = I_S (e^{V_BE/V_T} - 1)"
                 },
                 "LaTex": {
